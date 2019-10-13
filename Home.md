@@ -1,1 +1,2 @@
-[Final Presentation](https://github.com/PankoAliaksandr/Master-Thesis-WQU/blob/master/Panko_Yakimchyk_Final.pdf)
+[Final Presentation](https://github.com/PankoAliaksandr/Master-Thesis-WQU/blob/master/Final%20Presentation.html)
+[Original Master Thesis WQU](https://github.com/PankoAliaksandr/Master-Thesis-WQU/blob/master/Panko_Yakimchyk_Final.pdf)
